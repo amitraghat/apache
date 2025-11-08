@@ -1,0 +1,7 @@
+---
+- name: Starting & Enabling Apache httpd service.
+  service: 
+      name: httpd
+      state: started
+      enabled: true
+...      
